@@ -3,16 +3,19 @@
 
 A modern music discovery and streaming platform built with **Python and Django**.
 
+
 ## 📸 Screenshots
 
 ### 01. Homepage
-![Vibe Music Homepage](screenshots/homepage.png)
+![Vibe Music Homepage](screenshots/Screenshot%202026-12-23%20013717.png)
 
-### 02. Artist Page
-![Artist Page](screenshots/artist-page.png)
+### 02. Artist Profile
+![Artist Profile](screenshots/Screenshot%202026-12-23%20013658.png)
 
-### 03. Login Page
-![Login Page](screenshots/login.png)
+### 03. Sign In
+![Sign In Page](screenshots/Screenshot%202026-12-23%20013647.png)
+
+---
 
 ## 📖 About the Project
 
